@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe7ef">
+<title>Happy Monthsary, Darling ♡</title>
+<style>
+:root{--pink:#ff7fa7;--deep:#8d4261;--cream:#fff9fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px;background:linear-gradient(145deg,#ffe6ef,#fff8fb 55%,#e9eaff);font-family:Georgia,'Times New Roman',serif;color:#66394d;display:flex;align-items:center;justify-content:center;overflow-x:hidden}
+.card{width:min(100%,680px);background:rgba(255,255,255,.9);border:1px solid #ffd1e0;border-radius:28px;padding:clamp(18px,4vw,34px);text-align:center;box-shadow:0 18px 55px #bd789333;position:relative}
+.kicker{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#d66b91}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.05;margin:10px 0;color:#a94f72}
+.sub{font-size:17px;margin:0 0 20px;color:#9b7181}
+.photo{width:100%;display:block;border-radius:20px;box-shadow:0 8px 25px #9e668522}
+.message{font-size:17px;line-height:1.75;text-align:left;margin:24px auto 18px;max-width:560px}
+.message p{margin:0 0 14px}
+.signature{font-style:italic;text-align:center;color:#bd5d83;font-size:20px;margin-top:20px}
+button{border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(90deg,#ff8caf,#e979a4);color:white;font-weight:700;font-size:15px;box-shadow:0 7px 18px #e979a455;cursor:pointer}
+button:active{transform:scale(.98)}
+#secret{display:none;margin:18px auto 0;padding:17px;border-radius:18px;background:#fff0f5;color:#a94f72;font-size:19px;line-height:1.6;max-width:520px}
+#secret.show{display:block;animation:pop .45s ease}
+.heart{position:fixed;color:#f38bad;opacity:.55;pointer-events:none;animation:float 7s ease-in-out infinite;font-size:24px}
+@keyframes float{50%{transform:translateY(-22px) rotate(12deg)}}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+footer{font:12px system-ui,sans-serif;color:#b58b9b;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="heart" style="top:7%;left:7%">♡</div><div class="heart" style="top:18%;right:8%;animation-delay:1s">♥</div><div class="heart" style="bottom:9%;left:12%;animation-delay:2s">♡</div>
+<main class="card">
+  <div class="kicker">A little page made with love</div>
+  <h1>Happy Monthsary, Darling! ♡</h1>
+  <p class="sub">To my favorite person and my always.</p>
+  <img class="photo" src="couple_anime.png" alt="Cute anime illustration of us together">
+  <section class="message">
+    <p>Hi, darling! ❤️</p>
+    <p>Before this year ends, I just want to tell you how grateful I am for all the love you have given me. Thank you for being part of my life, for your love, patience, understanding, and for all the memories we have shared. I may not always express it perfectly, but I want you to know how much I appreciate and cherish you.</p>
+    <p>I know that it is not easy to go through that diagnosis, but let us continue to pray, trust in the Lord, and serve Him together. Let us take care of ourselves, stay healthy, and never give up. Always remember that God is faithful. He will never leave us nor forsake us, so let us hold on to Him and continue choosing each other through every season of life.</p>
+    <p>Once again, happy monthsary, my love! I love you, and here is to more months, more years, more memories, and hopefully a lifetime together.</p>
+  </section>
+  <button type="button" onclick="revealNote()">Tap for one more thing ♡</button>
+  <div id="secret">No matter how many ups and downs life brings, ikaw pa rin ang pipiliin ko. <strong>Ikaw pa rin ang uuwian. ❤️</strong></div>
+  <div class="signature">I love you, darling. Always. ♡</div>
+  <footer>Made especially for you · with love</footer>
+</main>
+<script>
+function revealNote(){document.getElementById('secret').classList.toggle('show');}
+</script>
+</body>
+</html>
